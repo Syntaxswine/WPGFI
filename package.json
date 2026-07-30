@@ -1,0 +1,20 @@
+{
+  "name": "red-under-green",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One night in a dark gallery. You are a broken Hellenistic sleeping satyr.",
+  "type": "module",
+  "//": "SPEC §0: no dependencies, ever. This file exists so Node loads js/*.js as ES modules by declaration rather than by syntax sniffing, and so the three instruments have names.",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "playtest": "node tools/playtest.mjs",
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs --port 8756",
+    "check": "npm test && npm run playtest && npm run build"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.13"
+  }
+}

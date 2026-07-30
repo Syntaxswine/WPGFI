@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Red Under Green — one night in a dark gallery</title>
+<meta name="description" content="A short atmospheric game. You are a broken Hellenistic sleeping satyr: red bole under a green-grey patina, one leg gone below the knee. Seven hours of gallery night, and a choice every hour about how much of you is still alive.">
+<meta name="author" content="Red Under Green">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0c0d">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Red Under Green">
+<meta property="og:description" content="Stone is safe and dead. Flesh is alive and doomed. One night in a dark gallery.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b0c0d'/%3E%3Ccircle cx='8' cy='8' r='4.5' fill='%23a8402f'/%3E%3Cpath d='M3.5 8a4.5 4.5 0 0 1 9 0 4.5 4.5 0 0 1-9 0z' fill='%235f6b5c' opacity='.72'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip-link" href="#stage">Skip to the text</a>
+
+<main id="app" class="app">
+
+  <!-- the character. faun.js owns everything inside. -->
+  <figure id="faun-mount" class="faun" role="img" aria-label="A broken red-and-green faun asleep on a rough mass of stone."></figure>
+
+  <!-- the three hairline meters. ui.js owns everything inside. -->
+  <aside id="meters" class="meters" aria-label="Condition"></aside>
+
+  <!-- the prose and the choices. ui.js owns everything inside. -->
+  <section id="stage" class="stage" tabindex="-1">
+    <header id="scene-head" class="scene-head"></header>
+    <div id="prose" class="prose" aria-live="polite" aria-atomic="false"></div>
+    <div id="choices" class="choices-wrap"></div>
+  </section>
+
+</main>
+
+<div class="chrome">
+  <button id="audio-toggle" class="audio-toggle" type="button" aria-pressed="false">
+    <span class="audio-toggle__mark" aria-hidden="true"></span>
+    <span class="audio-toggle__text">Sound</span>
+  </button>
+</div>
+
+<noscript>
+  <div class="noscript">
+    <p><b>Red Under Green</b> is made of moving text, drawn stone and generated sound. It needs JavaScript.</p>
+    <p>Nothing is loaded from anywhere else. Every byte is in this folder.</p>
+  </div>
+</noscript>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
